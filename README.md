@@ -1,4 +1,4 @@
-# VAPTOR AI Pentest GPT
+# VAPTOR AI Cybersecurity
 
 AI-powered vulnerability assessment, penetration testing, on-premise SIEM/SOC and IT Service Management (ITSM) platform by Cyber Watchdogs.
 
