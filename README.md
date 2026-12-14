@@ -1,6 +1,6 @@
 # VAPTOR AI Cybersecurity
 
-VAPTOR AI Cybersecurity for Autonomous Vulnerability Assessments, Penetration Testing (VAPT) & Compliance with ITSM, SIEM & SOC for MSSP, MSP, SME & SMB. By Cyber Watchdogs.
+VAPTOR AI Cybersecurity for Autonomous Vulnerability Assessments, Penetration Testing (VAPT) & AI Compliance with ITSM, SIEM & SOC for MSSP, MSP, SME & SMB. By Cyber Watchdogs.
 
 https://vaptgpt.com
 
